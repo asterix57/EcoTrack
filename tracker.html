@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>EcoTrack | Daily Tracker</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/tracker.css">
+
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">
+
+        🌿 EcoTrack
+
+    </div>
+
+    <nav>
+
+        <a href="index.html">Home</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="tracker.html">Tracker</a>
+        <a href="goals.html">Goals</a>
+
+    </nav>
+
+</header>
+
+<div class="tracker-container">
+
+<h1>🌍 Daily Carbon Tracker</h1>
+
+<p>Fill in your activities below.</p>
+
+<!-- FOOD -->
+
+<div class="section">
+
+<h2>🍔 Food</h2>
+
+<select id="food">
+
+<option>Beef</option>
+
+<option>Chicken</option>
+
+<option>Fish</option>
+
+<option>Vegetarian</option>
+
+<option>Vegan</option>
+
+
+</select>
+
+</div>
+
+<!-- TRANSPORT -->
+
+<div class="section">
+
+<h2>🚗 Transport</h2>
+
+<select id="transport">
+
+<option>Walking</option>
+
+<option>Bike</option>
+
+<option>Bus</option>
+
+<option>Train</option>
+
+<option>ElectricCar</option>
+
+<option>PetrolCar</option>
+
+</select>
+
+<br><br>
+
+<label>
+
+Distance (km)
+
+</label>
+
+<input
+type="number"
+id="distance"
+value="10"
+min="0">
+
+</div>
+
+<!-- ELECTRICITY -->
+
+<div class="section">
+
+<h2>⚡ Electricity</h2>
+
+<label>
+
+Electricity Used (kWh)
+
+</label>
+
+<input
+type="number"
+id="electricity"
+value="5"
+min="0">
+
+</div>
+
+<!-- WATER -->
+
+<div class="section">
+
+<h2>💧 Water</h2>
+
+<label>
+
+Minutes Water Is Running
+
+</label>
+
+<input
+type="number"
+id="water"
+value="10"
+min="0">
+
+</div>
+
+<button id="calculateBtn">
+
+Calculate My Carbon Footprint 🌱
+
+</button>
+
+<div class="result">
+
+<h2>Your Result</h2>
+
+<h1 id="result">
+
+0 kg CO₂
+
+</h1>
+
+</div>
+
+</div>
+
+<script src="data/emissionFactors.js"></script>
+
+<script src="js/storage.js"></script>
+
+<script src="js/calculator.js"></script>
+
+</body>
+
+</html>

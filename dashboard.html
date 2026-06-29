@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>EcoTrack | Dashboard</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/dashboard.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+
+🌿 EcoTrack
+
+</div>
+
+<nav>
+
+<a href="index.html">Home</a>
+<a href="dashboard.html">Dashboard</a>
+<a href="tracker.html">Tracker</a>
+<a href="goals.html">Goals</a>
+
+</nav>
+
+</header>
+
+<div class="dashboard">
+
+<h1>📊 Your Eco Dashboard</h1>
+
+<div class="stats">
+
+<div class="box">
+
+<h2>Today's Carbon</h2>
+
+<h1 id="todayCarbon">0 kg</h1>
+
+</div>
+
+<div class="box">
+
+<h2>Eco Score</h2>
+
+<h1 id="ecoScore">100</h1>
+
+</div>
+
+<div class="box">
+
+<h2>Current Level</h2>
+
+<h1 id="level">🌱 Seed</h1>
+
+</div>
+
+<div class="box">
+
+<h2>Daily Streak</h2>
+
+<h1 id="streak">1 Day</h1>
+
+</div>
+
+</div>
+
+<div class="chartCard">
+
+<canvas id="carbonChart"></canvas>
+
+</div>
+
+<div class="tips">
+
+<h2>🌱 Eco Recommendation</h2>
+
+<p id="tip">
+
+Track your activities to receive personalized advice.
+
+</p>
+
+</div>
+
+</div>
+<div class="box">
+
+<h2>Eco Progress</h2>
+
+<div class="circle">
+
+<span id="circleScore">100%</span>
+
+</div>
+
+</div>
+
+<script src="js/storage.js"></script>
+<script src="js/dashboard.js"></script>
+
+</body>
+
+</html>

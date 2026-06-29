@@ -1,0 +1,49 @@
+body{
+    background:linear-gradient(135deg,#7ed957,#4ecdc4);
+    min-height:100vh;
+}
+
+.achievementContainer{
+    max-width:1300px;
+    margin:40px auto;
+    padding:20px;
+}
+
+.achievementContainer h1
+/* =========================
+   Badge Icon
+========================= */
+
+.badgeIcon{
+
+width:90px;
+height:90px;
+
+margin:0 auto 20px;
+
+border-radius:50%;
+
+display:flex;
+
+justify-content:center;
+align-items:center;
+
+font-size:42px;
+
+background:linear-gradient(135deg,#22c55e,#16a34a);
+
+box-shadow:
+0 10px 20px rgba(0,0,0,.2),
+inset 0 4px 8px rgba(255,255,255,.4);
+
+color:white;
+
+transition:.35s;
+
+}
+
+.badge:hover .badgeIcon{
+
+transform:rotate(10deg) scale(1.1);
+
+}

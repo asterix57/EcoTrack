@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>EcoTrack | Goals</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/goals.css">
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">🌿 EcoTrack</div>
+
+<nav>
+
+<a href="index.html">Home</a>
+<a href="dashboard.html">Dashboard</a>
+<a href="tracker.html">Tracker</a>
+<a href="goals.html">Goals</a>
+
+</nav>
+
+</header>
+
+<div class="goalContainer">
+
+<h1>🎯 My Eco Goals</h1>
+
+<p>Set your weekly carbon footprint goal.</p>
+
+<input
+type="number"
+id="goalInput"
+placeholder="Enter your target (kg CO₂)"
+min="1">
+
+<button id="saveGoal">
+
+Save Goal 🌱
+
+</button>
+
+<div class="goalCard">
+
+<h2>Your Goal</h2>
+
+<h1 id="goalDisplay">
+
+No goal yet
+
+</h1>
+
+<h3>Progress</h3>
+
+<div class="progressBar">
+
+<div id="progressFill"></div>
+
+</div>
+
+<p id="progressText">
+
+0%
+
+</p>
+
+</div>
+
+</div>
+
+<script src="js/storage.js"></script>
+<script src="js/goals.js"></script>
+
+</body>
+
+</html>
